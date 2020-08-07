@@ -1,1 +1,1 @@
-Mykonos is packaging python function based from uiautomator, which is more faster than another tools. 
+Mykonos is python function packaged based from uiautomator, which is more faster than another tools. 
