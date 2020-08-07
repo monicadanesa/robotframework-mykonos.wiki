@@ -22,7 +22,7 @@ If there is a change to the element in the future, we just need to make a change
 4. If you want to create a keyword, the body should indent then the title keyword.\
 5. if you using argument in a keyword, you should be using some tabs after using the keyword\
 
-**resource.robot file :**\
+**resource.robot file :**
 1. Add Settings for add library it will be used\
 2. Add Variables for add setup apps, testrail  will be used\
 3. Add Keywords for add keyword which is will be used in every test case, like Open App, get device dimension, create test rail or other keywords frequently used.
@@ -30,3 +30,6 @@ If there is a change to the element in the future, we just need to make a change
 **importer.robot file :**\
 Add Settings for add resources it will be used fit with the path. for example, you can put this : 
 
+> *** Settings ***
+
+> Resource           ../Resources/resource.robot
