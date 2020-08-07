@@ -10,3 +10,21 @@ Create a file (sample.robot).
 Import __Mykonos__ Library on the Robot Framework Test Suite.
 
 Write test case base on Robot Framework guidance.
+
+**Selector Support:**
+
+text, textContains, textMatches, textStartsWith
+
+className, classNameMatches
+
+description, descriptionContains, descriptionMatches, descriptionStartsWith
+
+checkable, checked, clickable, longClickable
+
+scrollable, enabled,focusable, focused, selected
+
+packageName, packageNameMatches
+
+resourceId, resourceIdMatches
+
+index, instance
