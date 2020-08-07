@@ -2,14 +2,11 @@
 
 **Pros :**
 
-Setting up is pretty easy for a newbie
-
-Less Flaky
-
+Setting up is pretty easy for a newb\
+Less Flaky\
 Test execution is faster than Appium
 
 **Cons:**
 
-Still in Beta Version.
-
+Still in Beta Version.\
 To identify elements for Hybrid App only can use dump.xml command.
