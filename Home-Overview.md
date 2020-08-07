@@ -1,0 +1,1 @@
+Mykonos is an open-source Robot framework library for UI Automation testing on Android Device, it's a Python wrapper for UI-Automator. It is easy to set up, maintain and use, it has the same Robot Framework Structure and can be used in BDD syntax to write the test cases.
