@@ -1,6 +1,6 @@
-**Pross and Cons using Mykonos**
+**Pros and Cons using Mykonos**
 
-**Pross:**
+**Pros :**
 
 Setting up is pretty easy for a newbie
 
