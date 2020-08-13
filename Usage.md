@@ -17,7 +17,7 @@ packageName, packageNameMatches\
 resourceId, resourceIdMatches\
 index, instance
 
-Example code : 
+`Example code : `
 
 *** Settings ***\
 Library mykonos
